@@ -1,4 +1,4 @@
-`class OpticalComponent(Vector):
+`class OpticalComponent(Vector):`
 
 Any optical component transform as a vector in 3D space.
 
@@ -17,7 +17,7 @@ A round mirror.
 `class SquareMirror(BaseMirror):`
 A rectangular mirror.
 
-`lass BeamSplitter(Mirror):`
+`class BeamSplitter(Mirror):`
 A mirror which also transmits light is called a beamsplitter.
 
 `class Lens(OpticalComponent):`
